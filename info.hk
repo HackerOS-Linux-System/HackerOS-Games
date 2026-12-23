@@ -1,6 +1,24 @@
-// curl
-// tar
+[metadata]
+-> name    => hackeros-games
+-> version => 0.8
+-> authors => HackerOS Team
+-> license => see upstream
+-> tags    => "hackeros"
+-> bins.HackerOS-Games => "bin/HackerOS-Games"
+-> bins.bark-squadron => "bin/bark-squadron"
+-> bins.starblaster => "bin/starblaster"
+-> bins.the-racer => "bin/the-racer"
 
-> sudo wget -P /tmp https://github.com/HackerOS-Linux-System/HackerOS-Games/releases/download/v0.8/HackerOS-Games-Addons.tar.gz
-> sudo tar -xzf /tmp/HackerOS-Games-Addons.tar.gz -C /usr/share/HackerOS/Scripts/HackerOS-Games/addons/
-> sudo chmod a+x /usr/share/HackerOS/Scripts/HackerOS-Games/addons/*
+[description]
+-> summary => Dodatki HackerOS Games
+
+[specs]
+-> arch => x86_64
+
+[sandbox]
+-> disabled => true
+
+[recipe]
+-> manifest => "HackerOS Games"
+-> upstream.n1 => "HackerOS-Games addons"
+-> asset.n1 => "https://github.com/HackerOS-Linux-System/HackerOS-Games/releases/download/v0.8/HackerOS-Games-Addons.tar.gz"
