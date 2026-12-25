@@ -1,16 +1,16 @@
 [metadata]
 -> name    => hackeros-games
--> version => 0.8
 -> authors => HackerOS Team
--> license => see upstream
--> tags    => "hackeros"
+-> license => MIT
+-> tags    => "gaming, games, hackeros"
 -> bins.HackerOS-Games => "bin/HackerOS-Games"
 -> bins.bark-squadron => "bin/bark-squadron"
 -> bins.starblaster => "bin/starblaster"
 -> bins.the-racer => "bin/the-racer"
 
 [description]
--> summary => Dodatki HackerOS Games
+-> summary => HackerOS Games — launcher i kolekcja gier
+-> long    => Launcher gier HackerOS z grami bark-squadron, starblaster i the-racer. Wersja pochodzi z manifest.hk.
 
 [specs]
 -> arch => x86_64
@@ -20,5 +20,7 @@
 
 [recipe]
 -> manifest => "HackerOS Games"
--> upstream.n1 => "HackerOS-Games addons"
--> asset.n1 => "https://github.com/HackerOS-Linux-System/HackerOS-Games/releases/download/v0.8/HackerOS-Games-Addons.tar.gz"
+-> upstream.n1 => "HackerOS-Games HackerOS-Games bin/HackerOS-Games"
+-> upstream.n2 => "HackerOS-Games bark-squadron bin/bark-squadron"
+-> upstream.n3 => "HackerOS-Games starblaster bin/starblaster"
+-> upstream.n4 => "HackerOS-Games the-racer bin/the-racer"
